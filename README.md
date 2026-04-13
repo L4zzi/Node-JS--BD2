@@ -24,4 +24,3 @@ Antes de começar, você precisará ter instalado em sua máquina:
 ### 1. Clone o repositório
 ```bash
 git clone [https://github.com/L4zzi/INTEGRA-O-NODE.JS-E-MYSQL.git](https://github.com/L4zzi/INTEGRA-O-NODE.JS-E-MYSQL.git)
-cd INTEGRA-O-NODE.JS-E-MYSQL
